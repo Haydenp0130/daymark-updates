@@ -1,19 +1,19 @@
 {
-  "version": "0.1.53",
-  "notes": "Daymark 0.1.53 beta update.",
-  "pub_date": "2026-11-07T02:52:10.357Z",
+  "version": "2.0.0",
+  "notes": "Daymark 2.0.0 beta update.",
+  "pub_date": "2026-11-30T09:29:05.493Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sparksp0130-svg/daymark-updates/releases/download/beta-0.1.53/Daymark_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaHNOZ3JpbUZxckdZengxZ1paK0NCenFHME0zaHM5R2kwYS9iUlJaZ2YrVUtjNDhFbXBCblBWOHNlMVIwQ3BGdjUzWGVWOGk0SHRKdFF3akdRQnI5c0ZDWmdwNmxGUWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzOTU5NzUwCWZpbGU6RGF5bWFyay5hcHAudGFyLmd6CXZlcnNpb246MC4xLjUzCmJBRFh5OTc1TURTNEZjbXUybWRSam1TZEVJUktPNHo0YWxUdWVnRUpldHNXWmVmTkxWQVBheVA3NzhXd2NkUFhVS0JQakJleDZrb0wyY3ZRdytoekFnPT0K"
+      "url": "https://github.com/sparksp0130-svg/daymark-updates/releases/download/beta-2.0.0/Daymark_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaHNOZ3JpbUZxck5BeHYvTXF1eERSQTQxYkh0c2pBdzFqYldXbjFvMEtLTkxFYzZEeXhzamVhZXBhN0J6enN2MHM3bEw0d21UcURBYXh5ZHNYSitDajROb1gvaGlMZEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDMwNDEwCWZpbGU6RGF5bWFyay5hcHAudGFyLmd6CXZlcnNpb246Mi4wLjAKN2xFc3EzZG9Nb2hsM3hNTTZoRTU2YVdqd3lmSnIwV29DR0JSaXdhUG55T21mTzhBV0o1ZFk2VFRBRUV0cXEwVDJKaFF3MjlrWUtSMW9nNjhCbU5HQUE9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/sparksp0130-svg/daymark-updates/releases/download/beta-0.1.53/Daymark_x64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaHNOZ3JpbUZxckJKR2hnR0Ria1NHR2JLRmdhc1ZWdUNSUktTN1NBQS9RWTBOeVR3SWd2OEhtd2QvQ202MjdKbStCdkxhUEt0ZDQybUxnRTg3dDNzQzhWaWFqczdxMlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzOTYwMDIwCWZpbGU6RGF5bWFyay5hcHAudGFyLmd6CXZlcnNpb246MC4xLjUzCmc1TGdPa3BJdlU3cEtpd1JOUy9LZTdhTFQxWWdteTJYRCtOcEpzM2UxdjlXTG1vK1B4WVAwUDNwWng4dEhEWEFORm1sTFpRSjZOcUltSnNHMkJ3ZkRnPT0K"
+      "url": "https://github.com/sparksp0130-svg/daymark-updates/releases/download/beta-2.0.0/Daymark_x64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaHNOZ3JpbUZxck16dFFmNmNtQ1ludG1EbmpWend1VnNVRGt3VWpVU3c1b1JrUHc1QXV1Z0V6d1Bsc2pWQ21EME1uenVmZ2MxdkRXU0YvWEZDNFVVaXBXMjFyV0hBbndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDMwODU5CWZpbGU6RGF5bWFyay5hcHAudGFyLmd6CXZlcnNpb246Mi4wLjAKcDJxdXV3enp4Z1ZrYWR2WFpkYzAwYkpMNnNCbzYwQlVRbkw1eHRsV0M1R1NHWFFJUGFYbDk1QUE0amZwUFlqaWJMODQrRWtHd05pQmRzalU0YUY4QWc9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/sparksp0130-svg/daymark-updates/releases/download/beta-0.1.53/Daymark_0.1.53_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaHNOZ3JpbUZxckVVWnd3aWtnZmRnaWRPTDNlVDFnWEp6VlBCSERMUHFyYWxUcGhXU2w5Rk5keUZPamJGZVlGTTc4RFRNK011L1hrZkkya2E0MDRIMXhmTzJDeGtpbFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzOTU5OTU0CWZpbGU6RGF5bWFya18wLjEuNTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS41MwozRVZUUDN3ak1iZ2pDZnhyNXFyby9GTkZYbUM0SWxWa1F6SG1LSTZyRXlIemJmMVNNb2tZWjh6akhnZXlnd0VvM01JOXVGeUFxWEhVRis3c0RRL1pDQT09Cg=="
+      "url": "https://github.com/sparksp0130-svg/daymark-updates/releases/download/beta-2.0.0/Daymark_2.0.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaHNOZ3JpbUZxck5acURIWmJyZXp4MWlNYW5jZ2taN1hQMk9TY25XRUMrWXFLRGZyNWpNRXpzSC9tZDdhNHdZYXBKbzNJK3lLT0JSOUpLbXFtdXpFcUdrc0UxaUlNelFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDMwOTE0CWZpbGU6RGF5bWFya18yLjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjAKN0Vyb0I4M0VyV2hSaDJIb29CQW10bjNud2lHaHE2RXJPRXRzTlNrOENFSHRBVEhpeC8xbmtzRk9laUtub040VmlqdFJQZU9uN2szZmJyTE4xYS8wQmc9PQo="
     }
   }
 }
